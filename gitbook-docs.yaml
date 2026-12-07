@@ -1,0 +1,9 @@
+$schema: https://api.gitbook.com/gitbook-docs.yaml
+site: 
+  title: Castle-Security
+  structure:
+    -  type: space
+       key: writeups
+       title: Writeups
+       content:
+         directory: ./Writeups
