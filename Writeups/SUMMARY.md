@@ -1,3 +1,3 @@
 # Table of contents
 
-* [SQ1 The Unwinnable Game THM AoC](README.md)
+* [SQ1 The Unwinnable Game THM AoC](SQ1%20The%20Unwinnable%20Game%20THM%20AoC.md)
