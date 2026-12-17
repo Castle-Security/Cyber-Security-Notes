@@ -76,7 +76,6 @@ The physical pathways and the rules that make communication possible.
     - **Example:** Windows Defender Firewall or Linux `iptables`.
 
 ---
-
 #### Servers
 
 Powerful computers that provide shared resources and services to other devices (clients).
