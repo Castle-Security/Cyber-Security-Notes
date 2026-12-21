@@ -9,9 +9,10 @@ status: Complete
 
 The Domain Name System (DNS) is a fundamental internet service that translates human-friendly domain names (like www.hackthebox.com) into machine-readable IP addresses (like 104.22.58.122). Without DNS, you would need to memorize a long string of numbers for every website you want to visit.
 
-Address Type Description Example
-`Domain Name` 	A readable name that is easy for humans to remember. 	www.google.com
-`IP Address` 	A numerical address used by computers to identify each other on a network. 	93.184.216.34
+| Address Type  | Desciprion                                                                 | Example          |
+| ------------- | -------------------------------------------------------------------------- | ---------------- |
+| `Domain Name` | A readable name that is easy for humans to remember                        | `www.google.com` |
+| `IP Address`  | A numerical address used by computers to identify each other on a network. | `91.184.216.34`  |
 
 ## The DNS Hierarchy
 

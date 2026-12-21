@@ -39,6 +39,7 @@ NAT operates on a router or gateway that sits between a private network and the 
 - **State Tracking**: The router records this translation (private IP + port <-> public IP + new port) in a NAT table. This table allows it to keep track of active sessions for multiple internal devices.
 - **Inbound Traffic**: When the web server sends a response, it addresses it to the router's public IP (203.0.113.50) and the new port.
 - **Reverse Translation**: The router receives the response, consults its NAT table to find the corresponding internal device (192.168.1.10), and translates the destination IP address back to the private IP. It then forwards the packet to the correct device on the local network.
+![](Attachments/Pasted%20image%2020261221212659.png)
 
 ## Types of NAT
 
