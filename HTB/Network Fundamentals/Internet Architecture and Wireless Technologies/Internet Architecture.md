@@ -1,11 +1,11 @@
 ## 1. Peer-to-Peer (P2P) Architecture
 
-**What it is**: A decentralized network where each device (node) acts as both a client and a server.
+**What it is**: A decentralised network where each device (node) acts as both a client and a server.
 
-**How it works**: Nodes communicate directly with one another to share resources like files or bandwidth, without needing a central server. A central server might be used for coordination (partially centralized), but it doesn't host the shared data.
+**How it works**: Nodes communicate directly with one another to share resources like files or bandwidth, without needing a central server. A central server might be used for coordination (partially centralised), but it doesn't host the shared data.
 
 **Example**: BitTorrent. A user with a complete file (seeder) allows multiple other users to download pieces of the file directly from them and from each other simultaneously.
-    
+
 **Advantages**:
 - **Scalability**: The network's capacity grows as more peers join.
 - **Resilience**: No single point of failure; the network continues if one node goes offline.
@@ -15,10 +15,11 @@
 - **Management Complexity**: Difficult to enforce security policies or updates centrally.
 - **Reliability Issues**: Resources can become unavailable if too many peers leave the network.
 - **Security**: Each node is a potential point of attack.
+![](Attachments/Pasted%20image%2020261221232604.png)
 
 ## 2. Client-Server Architecture
 
-**What it is**: A centralized model where clients (user devices) request resources or services from a server.
+**What it is**: A centralised model where clients (user devices) request resources or services from a server.
 
 **How it works**: A client (e.g., your web browser) sends a request to a server (e.g., a web server). The server processes the request and sends the requested data (e.g., a webpage) back to the client.
 **Tiered Models**:
@@ -27,13 +28,14 @@
 - **N-Tier**: Extends the three-tier model with additional server layers for more complex applications.
 
 **Advantages**:
-- **Centralized Control**: Easy to manage, update, and apply security policies.
-- **Performance**: Servers can be optimized for specific tasks.
+- **Centralised Control**: Easy to manage, update, and apply security policies.
+- **Performance**: Servers can be optimised for specific tasks.
 
 **Disadvantages**:
 - **Single Point of Failure**: If the server goes down, the service is unavailable for all clients.
 - **High Cost**: Servers are expensive to purchase, operate, and maintain.
 - **Network Congestion**: Too many client requests can overload the server and network.
+![](Attachments/Pasted%20image%2020261221232616.png)
 
 ## 3. Hybrid Architecture
 
@@ -45,15 +47,16 @@
 
 **Advantages**:
 - Efficiency: Reduces server workload by offloading data transfer to peers.
-- Control: Maintains centralized control for authentication and management.
+- Control: Maintains centralised control for authentication and management.
 
 **Disadvantages**:
 - Complexity: Difficult to design and implement.
 - Potential Single Point of Failure: The coordinating server can still be a point of failure, preventing peers from finding each other.
+![](Attachments/Pasted%20image%2020261221232633.png)
 
 ## 4. Cloud Architecture
 
-**What it is**: An architecture where computing resources (servers, storage, apps) are hosted by a third-party provider (e.g., AWS, Azure) and accessed on-demand over the internet. It's a highly virtualized client-server model.
+**What it is**: An architecture where computing resources (servers, storage, apps) are hosted by a third-party provider (e.g., AWS, Azure) and accessed on-demand over the internet. It's a highly virtualised client-server model.
 
 Key Characteristics:
 - On-demand self-service: Provision resources automatically.
@@ -73,20 +76,22 @@ Key Characteristics:
 - Vendor Lock-in: Difficult to switch between cloud providers.
 - Security/Compliance: Relying on a third party for data security can be a concern.
 - Connectivity Dependent: Requires a stable internet connection.
+![](Attachments/Pasted%20image%2020261221232647.png)
 
 ## 5. Software-Defined Networking (SDN)
 
 **What it is**: An architecture that separates the network's control plane (which decides where traffic goes) from the data plane (which forwards the traffic.
 
-**How it works**: A centralized software controller makes all routing decisions and pushes instructions down to the network hardware (switches, routers), which simply execute the forwarding commands. This makes the network programmable and flexible.
+**How it works**: A centralised software controller makes all routing decisions and pushes instructions down to the network hardware (switches, routers), which simply execute the forwarding commands. This makes the network programmable and flexible.
 
 **Example**: Used in large datacenters to dynamically manage traffic flows and allocate bandwidth in real-time.
 
 **Advantages**:
-- Centralized Control: Simplifies overall network management.
+- Centralised Control: Simplifies overall network management.
 - Programmability: Network policies can be changed and automated through software.
-- Efficiency: Optimizes traffic flow and resource use.
+- Efficiency: Optimises traffic flow and resource use.
 
 **Disadvantages**:
 - Controller Vulnerability: The central controller is a critical single point of failure.
-- Complexity: Requires specialized skills and tools to implement and manage.
+- Complexity: Requires specialised skills and tools to implement and manage.
+![](Attachments/Pasted%20image%2020261221232720.png)
