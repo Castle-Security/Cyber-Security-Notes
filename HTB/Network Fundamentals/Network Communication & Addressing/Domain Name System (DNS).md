@@ -18,6 +18,7 @@ The Domain Name System (DNS) is a fundamental internet service that translates h
 
 DNS is organized in a hierarchical, tree-like structure. This allows for a distributed and scalable system for managing domain names globally.
 
+![](Attachments/Pasted%20image%2020261221213043.png)
 - **Root Servers**: At the very top of the hierarchy. They don't know the IP address for every domain, but they know where to find the servers that do.
 - **Top-Level Domains (TLDs)**: These are the extensions at the end of a domain, such as .com, .org, .net, or country-specific codes like .uk and .de.
 - **Second-Level Domains**: This is the unique part of the domain name, like hackthebox in hackthebox.com.
@@ -26,6 +27,8 @@ DNS is organized in a hierarchical, tree-like structure. This allows for a distr
 ## How DNS Works: The Resolution Process
 
 When you type a domain name into your browser, a process called DNS resolution (or domain translation) occurs to find the corresponding IP address.
+
+![](Attachments/Pasted%20image%2020261221213106.png)
 
 Here is a step-by-step breakdown:
 
