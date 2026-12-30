@@ -21,7 +21,6 @@ Routing: Sends data to the correct destination on your local network or the inte
 Wireless Access Point (WAP): Creates the Wi-Fi signal that devices connect to.
 
 It typically has a WAN port (for internet from your modem), LAN ports (for wired devices), and antennae to transmit/receive signals.
-
 ### 2. Mobile Hotspot
 This feature lets a smartphone share its cellular data connection (e.g., 4G/5G) with other devices over Wi-Fi.
 
@@ -39,16 +38,13 @@ Types:
 ## Frequencies in Wireless Communications
 
 Wireless signals are transmitted on specific frequencies, measured in Hertz (Hz). The frequency affects speed, range, and interference.
-
 ### 2.4 GHz:
 Pros: Longer range, better at penetrating solid objects like walls.
 Cons: Slower speeds, more prone to interference from microwaves, Bluetooth devices, and other Wi-Fi networks.
 Used by: Wi-Fi standards 802.11b/g/n.
-
 ### 5 GHz:
 Pros: Faster speeds, less congested and less interference.
 Cons: Shorter range, less effective at penetrating walls.
 Used by: Wi-Fi standards 802.11a/n/ac/ax.
-
-    Cellular Bands: Frequencies used for 4G/5G mobile networks, ranging from low (e.g., 700 MHz for wide coverage) to very high (e.g., 28 GHz for ultra-fast 5G in dense areas).
+Cellular Bands: Frequencies used for 4G/5G mobile networks, ranging from low (e.g., 700 MHz for wide coverage) to very high (e.g., 28 GHz for ultra-fast 5G in dense areas).
 Government agencies (like the FCC in the US) regulate these frequencies to prevent interference.
